@@ -506,44 +506,36 @@ main:focus {
 
 /* ---------- Timeline ---------- */
 .timeline {
-  list-style: none;
   display: grid;
-  gap: var(--s2);
+  gap: var(--s1);
   margin-top: var(--s4);
   position: relative;
 }
 
-.tl-item {
-  position: relative;
-  background: var(--paper);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
-}
-
-.tl-item.is-active {
-  border-color: var(--accent);
-  box-shadow: 0 8px 24px -16px rgb(15 118 110 / 0.5);
-}
-
-.tl-heading {
-  margin: 0;
-  font: inherit;
-}
-
 .tl-button {
+  position: relative;
   display: grid;
   grid-template-columns: auto 1fr;
   column-gap: var(--s2);
   width: 100%;
-  padding: var(--s3);
+  padding: var(--s2) var(--s3);
   text-align: left;
-  background: none;
-  border: 0;
+  background: var(--paper);
+  border: 1px solid var(--rule);
   border-radius: var(--radius);
   font: inherit;
   color: inherit;
   cursor: pointer;
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.tl-button:hover {
+  border-color: color-mix(in srgb, var(--accent) 50%, var(--rule));
+}
+
+.tl-button[aria-selected="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 8px 24px -16px rgb(15 118 110 / 0.5);
 }
 
 .tl-dot {
@@ -557,7 +549,7 @@ main:focus {
   transition: background-color 0.2s var(--ease);
 }
 
-.tl-item.is-active .tl-dot,
+.tl-button[aria-selected="true"] .tl-dot,
 .tl-button:hover .tl-dot {
   background: var(--accent);
 }
@@ -580,7 +572,12 @@ main:focus {
 }
 
 .tl-panel {
-  padding: 0 var(--s3) var(--s3) calc(var(--s3) + 14px + var(--s2));
+  margin-top: var(--s2);
+  padding: var(--s3);
+  background: var(--paper);
+  border-radius: var(--radius);
+  border-left: 4px solid var(--accent);
+  max-width: 760px;
 }
 
 .tl-summary {
@@ -599,7 +596,7 @@ main:focus {
 @media (min-width: 900px) {
   .timeline {
     grid-template-columns: repeat(3, 1fr);
-    align-items: start;
+    gap: var(--s2);
   }
 
   .timeline::before {
@@ -607,10 +604,13 @@ main:focus {
     position: absolute;
     left: var(--s3);
     right: var(--s3);
-    top: 34px;
+    top: 50%;
     height: 2px;
     background: var(--rule);
-    z-index: 0;
+  }
+
+  .tl-panel {
+    margin-top: var(--s3);
   }
 }
 
