@@ -9,7 +9,7 @@
 - **Name:** Christopher Moy (goes by Chris)
 - **Location:** New York, NY
 - **Email:** moychristopher21@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/christopher-moy/ `[PLACEHOLDER: confirm this URL is current — copied from the existing site]`
+- **LinkedIn:** https://www.linkedin.com/in/christopher-moy/
 - **GitHub:** https://github.com/moychristopher21-bit
 - **CV PDF:** `/public/Christopher-Moy-CV.pdf` (copy of `assets/Christopher-Moy-Resume.pdf`)
 - **Headshot:** `assets/chris-moy.jpg`
@@ -30,7 +30,7 @@ I help teams turn messy business needs into technology people actually use. I st
 
 I learned to do that under pressure at EY, where I spent nearly three years on global SAP finance transformations across North America and EMEA. I led finance-workstream defect management that resolved 1,000+ defects while keeping milestones on track, coordinated data conversion across 10+ mock cycles, and built a 1,000+ field SAP data dictionary that teams could reuse. Since then I've earned an MS in Management and Analytics at NYU with a 4.00 GPA, led product strategy for Gotham Oracle's Partner Health Console as my capstone, and won first place in a Base44-hosted pitch competition.
 
-Next, I'm looking for a role in product strategy, go-to-market, business analysis, technology consulting, or AI product, where I can sit between the business and the build and help a team ship something that sticks. `[PLACEHOLDER: optional, add preferred location / remote / start date]`
+Next, I'm looking for a role in product strategy, go-to-market, business analysis, technology consulting, or AI product, where I can sit between the business and the build and help a team ship something that sticks.
 
 ## Impact stats (use only these on the site)
 
@@ -88,7 +88,7 @@ Chicago, IL · June – September 2019
 2. **NYU SPS** · Aug 2024 – May 2026 · MS Management and Analytics (Risk Analytics), 4.00 GPA, Academic Excellence Award · Capstone, Loeb.nyc and Socially projects, AI research.
 3. **Gotham Oracle** · Jan 2026 – Oct 2026 · Product Strategy Lead (NYU capstone, Jan – May), then Go-to-Market Specialist Intern (Jun – Oct).
 
-`[PLACEHOLDER: what happened Jul 2023 – Jul 2024? Leave the gap unlabeled, or add one line if you want to explain it]`
+The July 2023 – July 2024 period is left unlabeled.
 
 ## Education
 
@@ -113,4 +113,4 @@ SQL · Salesforce · Perplexity · Claude · Base44 · Figma · Vercel · Python
 
 ## Personal (optional, used by the chatbot persona only)
 
-- Played lacrosse goalie and was team captain. `[PLACEHOLDER: confirm, and add team/school and years if you want the bot to mention it. Not on the CV, so the bot will not state it as fact until it is written here.]`
+- Played lacrosse goalie and was a team captain (from Chris directly; not on the CV). `[PLACEHOLDER: optional, team/school and years]`

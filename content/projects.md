@@ -16,7 +16,7 @@ role: Your title on the project
 dates: Month YYYY – Month YYYY
 tags: [GTM, Product, Consulting, Data, AI]   # only these five, used by the filter
 featured: true                # true for the 3 home-page cards
-thumbnail: /images/projects/url-slug.jpg     # or [PLACEHOLDER]
+thumbnail: /images/projects/url-slug.jpg     # or none for a generated typographic card
 outcome: One line, bold on the card and at the top of the case study
 figma_url: optional, embeds a Figma prototype iframe when present
 ```
@@ -36,7 +36,7 @@ role: Product Strategy Lead
 dates: January – May 2026
 tags: [Product, AI, Consulting]
 featured: true
-thumbnail: [PLACEHOLDER: screenshot of the Figma prototype]
+thumbnail: none  # use a screenshot of the Figma prototype once the link is added; until then a generated typographic card
 outcome: Led discovery and delivered client-approved specs, wireframes, and a Figma prototype for an AI-assisted Partner Health Console.
 figma_url: [FIGMA_URL]
 ```
@@ -77,7 +77,7 @@ role: Go-to-Market Specialist
 dates: August – December 2025
 tags: [GTM, Product]
 featured: true
-thumbnail: [PLACEHOLDER]
+thumbnail: none  # generated typographic card
 outcome: Won first place in a course pitch competition hosted by Base44.
 ```
 
@@ -114,7 +114,7 @@ role: Consultant
 dates: October – December 2025
 tags: [Product, GTM, Consulting]
 featured: true
-thumbnail: [PLACEHOLDER]
+thumbnail: none  # generated typographic card
 outcome: Evaluated 20+ product concepts and recommended a launch approach for a private air charter concept.
 ```
 
@@ -151,7 +151,7 @@ role: Staff, then Senior Technology Consultant
 dates: October 2020 – June 2023
 tags: [Consulting, Data]
 featured: false
-thumbnail: [PLACEHOLDER: abstract image, no client logos]
+thumbnail: none  # generated typographic card, no client logos
 outcome: Coordinated global teams to resolve 1,000+ defects across two SAP Finance transformations while holding milestones.
 ```
 
@@ -191,7 +191,7 @@ role: Data Analyst Intern
 dates: June – September 2019
 tags: [Data, Product]
 featured: false
-thumbnail: [PLACEHOLDER]
+thumbnail: none  # generated typographic card
 outcome: Rolled out Salesforce with full staff adoption, cutting an estimated 10 hours a week of manual tracking.
 ```
 
@@ -202,7 +202,7 @@ Full staff adoption and an estimated 10 hours per week of manual tracking remove
 Data Analyst Intern.
 
 ### Problem
-Staff tracked a youth employment program serving 10,000+ participants and 30+ nonprofit partners manually. `[PLACEHOLDER: confirm "manually" describes the before-state]`
+The organization ran a youth employment program serving 10,000+ participants and 30+ nonprofit partners, and staff were spending time on manual tracking.
 
 ### Process
 Gathered staff requirements, configured Salesforce fields and workflows, migrated 1,000+ legacy records, and trained users. Also produced digital badge completion reports for the program.
@@ -228,12 +228,12 @@ role: Lead Researcher
 dates: January 2026 – Present
 tags: [AI, Data]
 featured: false
-thumbnail: [PLACEHOLDER]
-outcome: [PLACEHOLDER: one-line outcome or status, e.g. paper in progress]
+thumbnail: none  # generated typographic card
+outcome: Ongoing research into how AI can support content moderation in workplace communications.
 ```
 
 ### Outcome
-`[PLACEHOLDER]`
+Research in progress since January 2026.
 
 ### My role
 Lead Researcher.
@@ -245,7 +245,7 @@ Researching applications of AI to content moderation in workplace communications
 `[PLACEHOLDER]`
 
 ### Result
-`[PLACEHOLDER: findings so far, or "In progress"]`
+In progress. `[PLACEHOLDER: findings so far, if you want to share any]`
 
 ### Tools
 `[PLACEHOLDER]`
