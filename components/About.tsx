@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import headshot from "@/public/images/chris-moy.jpg";
 import { about } from "@/lib/site";
 
@@ -22,6 +23,9 @@ export default function About() {
           {about.map((p) => (
             <p key={p.slice(0, 24)}>{p}</p>
           ))}
+          <Link className="text-link" href="/experience">
+            See my career and skills<span aria-hidden="true"> &rarr;</span>
+          </Link>
         </div>
       </div>
     </section>
