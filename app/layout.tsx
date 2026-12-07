@@ -1,3 +1,4 @@
+import { siteUrl } from "@/lib/url";
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import Header from "@/components/Header";
@@ -8,11 +9,6 @@ import "./globals.css";
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-display", display: "swap" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
 
 const title = `${site.name} | Strategy, Product and Analytics`;
 

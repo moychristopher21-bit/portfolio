@@ -1,11 +1,8 @@
+import { siteUrl } from "@/lib/url";
 import type { MetadataRoute } from "next";
 import { getProjects } from "@/lib/projects";
 
-const base =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
+const base = siteUrl;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
