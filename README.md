@@ -1,28 +1,23 @@
-# My personal website
+# Christopher Moy: personal website
 
-Christopher Moy's portfolio: a one-page "briefing document" site with a career roadmap, case studies, capabilities and resume. Plain HTML and CSS, no build step, served by GitHub Pages.
+Two-page portfolio (home and projects, with a case study page per project) built with Next.js and deployed on Vercel.
 
-## Files
-- `index.html`: the page
-- `style.css`: all styles (colors and type are set as variables at the top)
-- `assets/chris-moy.jpg`: headshot (800×1000)
-- `assets/Christopher-Moy-Resume.pdf`: resume shown on the site (phone number removed)
-- `scripts/check_site.py`: checks links, assets, and that no phone number is published
-- `scripts/prepare_assets.py`: rebuilds the headshot and resume assets
-- `docs/superpowers/`: the design and build plan
+## Edit the content
+- `content/projects.md`: projects and case studies. The site reads this file at build time, so editing it updates the Projects page, the featured cards and the case study pages. Leave out any heading you have nothing true to say under; the site hides it.
+- `lib/site.ts`: home page copy (headline, stats, About, timeline, skills, credentials), all taken from `content/cv.md`.
+- `public/Christopher-Moy-CV.pdf`: the CV behind every "Download CV" button.
+- `public/images/chris-moy.jpg`: headshot.
+- `app/globals.css`: design tokens (colors, fonts, spacing) at the top.
 
-## Preview locally
+To embed a Figma prototype in a case study, add `figma_url: https://www.figma.com/...` to that project's metadata block.
+
+## Run locally
 ```
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
-Then open http://localhost:8000.
+Then open http://localhost:3000. `npm run build` checks that everything compiles.
 
-## Update the resume
-```
-python3 scripts/prepare_assets.py path/to/headshot.jpg path/to/resume.pdf "(555) 555-5555"
-python3 scripts/check_site.py
-```
-The third argument is the phone number exactly as printed on the resume, so it can be removed. It is never saved to the repo.
-
-## Publish with GitHub Pages
-In the repository, open **Settings > Pages**, set **Source** to "Deploy from a branch", choose `main` and `/ (root)`, and save. The site appears at https://moychristopher21-bit.github.io/portfolio/ within a minute or two.
+## Deploy
+Vercel builds every push. `main` is the live site; every pull request gets its own preview link.
+Optional: set `NEXT_PUBLIC_SITE_URL` (for example `https://chrismoy.com`) in Vercel once you have a custom domain, so link previews and the sitemap use it.
