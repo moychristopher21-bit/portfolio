@@ -113,4 +113,4 @@ SQL · Salesforce · Perplexity · Claude · Base44 · Figma · Vercel · Python
 
 ## Personal (optional, used by the chatbot persona only)
 
-- Played lacrosse goalie and was a team captain (from Chris directly; not on the CV). `[PLACEHOLDER: optional, team/school and years]`
+- Played lacrosse goalie and was a team captain (from Chris directly; not on the CV).

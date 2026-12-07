@@ -1,6 +1,6 @@
 # Running the master prompt in Claude Code
 
-1. **Fill the gaps first.** Open `content/cv.md` and `content/projects.md` and replace the `[PLACEHOLDER]` items you can (at minimum: LinkedIn URL, Figma link, lacrosse line). Anything left will show up in Claude's placeholder report.
+1. **Fill the gaps first.** Open `content/cv.md` and `content/projects.md` and check nothing is marked `[PLACEHOLDER]` (all known gaps are filled as of Dec 7). To add a project later, copy a section in `projects.md`.
 2. **Pick your choices.** In `content/master-prompt.md`, change the accent color, fonts, or target roles if you don't like the proposals.
 3. **Get the files locally.** Merge the content PR, then in a terminal:
    ```bash

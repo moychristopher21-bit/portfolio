@@ -22,7 +22,9 @@ figma_url: optional, embeds a Figma prototype iframe when present
 ```
 
 Body headings, in order: **Outcome** · **My role** · **Problem** · **Process** · **Result** · **Tools** · **What I'd do next**.
-Keep each to 1–4 short sentences or bullets. If a section has no facts yet, leave the placeholder; the site should hide empty optional sections rather than invent text.
+Keep each to 1–4 short sentences or bullets. Leave out any heading you have nothing true to say under; the site hides missing sections rather than inventing text.
+
+To add a project later, copy any section below, change the metadata, and fill in the headings you have facts for.
 
 ---
 
@@ -38,32 +40,28 @@ tags: [Product, AI, Consulting]
 featured: true
 thumbnail: none  # use a screenshot of the Figma prototype once the link is added; until then a generated typographic card
 outcome: Led discovery and delivered client-approved specs, wireframes, and a Figma prototype for an AI-assisted Partner Health Console.
-figma_url: [FIGMA_URL]
 ```
 
 ### Outcome
 Client-approved functional specifications, wireframes, and a clickable Figma prototype for a Partner Health Console that helps Gotham Oracle's small-business partners understand their customers and know what to do next.
 
 ### My role
-Product Strategy Lead for an NYU capstone team. I led client discovery and owned the path from requirements to prototype. `[PLACEHOLDER: team size and who you worked with on the client side, without names if preferred]`
+Product Strategy Lead. This was a solo project: I led client discovery and owned everything from requirements to the prototype.
 
 ### Problem
-Gotham Oracle works with local small-business partners. The product needed a way to gather customer data, make sense of user feedback, and turn it into clear recommended actions for those partners. `[PLACEHOLDER: one sentence on what partners struggled with before, in your words]`
+Gotham Oracle works with local small-business partners. The product needed a way to gather customer data, make sense of user feedback, and turn it into clear recommended actions for those partners.
 
 ### Process
-- **Discovery:** Led client discovery to understand the business, its partners, and what a "healthy" partner looks like. `[PLACEHOLDER: how many interviews or sessions, if you know]`
+- **Discovery:** Led client discovery to understand the business, its partners, and what a "healthy" partner looks like.
 - **Requirements:** Wrote functional specifications and got client approval on them.
 - **Design:** Built wireframes, then a Figma prototype.
 - **Concept:** Three core ideas: gamification to gather customer data, AI to summarize user feedback, and recommended actions for business partners.
 
 ### Result
-The client approved the functional specifications, wireframes, and prototype. The partner-health thinking carried into my Go-to-Market Specialist internship at Gotham Oracle (June – October 2026), where I developed potential premium offerings around partner health, loyalty mechanics, and listing performance and served as the product contact to keep implementation aligned with the framework. `[PLACEHOLDER: anything shipped or tested since, only if true]`
+The client approved the functional specifications, wireframes, and prototype. The partner-health thinking carried into my Go-to-Market Specialist internship at Gotham Oracle (June – October 2026), where I developed potential premium offerings around partner health, loyalty mechanics, and listing performance and served as the product contact to keep implementation aligned with the framework.
 
 ### Tools
-Figma · `[PLACEHOLDER: other tools used, e.g. Claude, Base44, Notion]`
-
-### What I'd do next
-`[PLACEHOLDER: your own view. Suggestions to react to, not facts: test the prototype with a handful of partners; define the 3–5 signals that make up "partner health"; pilot the AI feedback summary with one neighborhood before scaling.]`
+Figma
 
 ---
 
@@ -91,16 +89,10 @@ Go-to-Market Specialist.
 Socially is a B2B event platform. It needed positioning that connected small, curated events with what B2B buyers care about: relationship building, deal flow, and pipeline influence.
 
 ### Process
-Developed thought-leadership content and positioning for the platform. `[PLACEHOLDER: research, audiences, channels]`
+Helped shape the company's strategic positioning and messaging, and the pitch for its growth flywheel. Developed thought-leadership content to support it.
 
 ### Result
 Won first place in the course pitch competition hosted by Base44.
-
-### Tools
-`[PLACEHOLDER]`
-
-### What I'd do next
-`[PLACEHOLDER]`
 
 ---
 
@@ -125,19 +117,13 @@ Evaluated 20+ product concepts and presented launch recommendations for a privat
 Consultant on an NYU project team.
 
 ### Problem
-`[PLACEHOLDER: the brief from Loeb.nyc, in one or two sentences]`
+Loeb.nyc wanted help identifying potential startup ideas worth pursuing.
 
 ### Process
-Evaluated 20+ product concepts for customer need, market fit, and commercial potential.
+Ran market sizing and evaluated 20+ product concepts for customer need, market fit, and commercial potential.
 
 ### Result
 Presented target segments, positioning, pricing considerations, and launch recommendations for a private air charter concept.
-
-### Tools
-`[PLACEHOLDER]`
-
-### What I'd do next
-`[PLACEHOLDER]`
 
 ---
 
@@ -174,10 +160,7 @@ Two global SAP Finance Record-to-Report transformations across North America and
 1,000+ defects resolved while maintaining milestones and release exit criteria. Built a defect dashboard so the client's run-and-maintain team could see and prioritize issues after handoff.
 
 ### Tools
-SAP GUI · HP ALM · Azure DevOps · `[PLACEHOLDER: confirm which tools were used here]`
-
-### What I'd do next
-`[PLACEHOLDER]`
+SAP GUI · HP ALM · Azure DevOps
 
 ---
 
@@ -213,9 +196,6 @@ Full staff adoption; manual tracking reduced by an estimated 10 hours per week.
 ### Tools
 Salesforce
 
-### What I'd do next
-`[PLACEHOLDER]`
-
 ---
 
 ## AI content moderation research
@@ -239,16 +219,8 @@ Research in progress since January 2026.
 Lead Researcher.
 
 ### Problem
-Researching applications of AI to content moderation in workplace communications. `[PLACEHOLDER: research question]`
-
-### Process
-`[PLACEHOLDER]`
+How AI can be used for content moderation in workplace communications.
 
 ### Result
-In progress. `[PLACEHOLDER: findings so far, if you want to share any]`
+In progress.
 
-### Tools
-`[PLACEHOLDER]`
-
-### What I'd do next
-`[PLACEHOLDER]`

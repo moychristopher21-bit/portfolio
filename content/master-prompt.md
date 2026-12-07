@@ -37,7 +37,7 @@ Home page, single scroll, in this order:
 Projects page:
 - Responsive card grid with thumbnail, title, one-line outcome, and tags. Add a tag filter (GTM, Product, Consulting, Data, AI).
 - Order and content come from projects.md: Gotham Oracle Partner Health Console (NYU capstone); Socially GTM positioning (1st place, Base44 pitch competition); Loeb.nyc concept evaluation; EY SAP transformation work; Chicago Learning Exchange Salesforce rollout; AI content moderation research.
-- Each card opens a case study page (/projects/[slug]) with this template: bold outcome line; "My role" line; Problem -> Process -> Result; tools used; "What I'd do next". Support an optional embedded Figma prototype iframe when figma_url is set (Gotham Oracle uses [FIGMA_URL] for now). Hide a section whose only content is a placeholder, and list it in the placeholder report.
+- Each card opens a case study page (/projects/[slug]) with this template: bold outcome line; "My role" line; Problem -> Process -> Result; tools used; "What I'd do next". Support an optional embedded Figma prototype iframe when a project has figma_url set (none do yet). Skip any heading a project leaves out.
 - Generate the pages from projects.md at build time (static generation), so editing the Markdown updates the site.
 
 Aesthetic: clean, modern, editorial. Lots of white space. One accent color: deep teal #0F766E on white/near-white backgrounds with near-black text. Fonts: Fraunces for headings, Inter for body, self-hosted via next/font. Max content width ~1100px, consistent spacing scale, subtle hover states, fade/slide-on-scroll animations that respect prefers-reduced-motion. Avoid heavy 3D or particle effects.
