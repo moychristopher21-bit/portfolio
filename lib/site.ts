@@ -1,4 +1,6 @@
-// Home page copy. Every fact here comes from content/cv.md.
+import { basePath } from "./url";
+
+// Site copy. Every fact here comes from content/cv.md.
 
 export const site = {
   name: "Christopher Moy",
@@ -13,7 +15,7 @@ export const site = {
   email: "moychristopher21@gmail.com",
   linkedin: "https://www.linkedin.com/in/christopher-moy/",
   github: "https://github.com/moychristopher21-bit",
-  cv: "/Christopher-Moy-CV.pdf",
+  cv: `${basePath}/Christopher-Moy-CV.pdf`,
   location: "New York, NY",
 };
 
@@ -90,4 +92,27 @@ export const credentials = [
   { name: "EY", detail: "Technology Consultant, 2020 – 2023" },
   { name: "NYU SPS", detail: "MS Management & Analytics, 4.00 GPA" },
   { name: "University of Notre Dame", detail: "BBA Business Analytics, Mendoza College of Business" },
+];
+
+export const education = [
+  {
+    school: "New York University, School of Professional Studies",
+    dates: "August 2024 – May 2026",
+    degree: "Master of Science in Management and Analytics",
+    details: ["Concentration: Risk Analytics", "GPA 4.00/4.00", "NYU SPS Academic Excellence Award"],
+  },
+  {
+    school: "University of Notre Dame, Mendoza College of Business",
+    dates: "August 2016 – May 2020",
+    degree: "Bachelor of Business Administration, Business Analytics",
+    details: ["Minor: Peace Studies"],
+  },
+];
+
+export const leadership = [
+  { role: "Lead Researcher", org: "NYU SPS Research", dates: "January 2026 – Present", note: "Researching applications of AI to content moderation in workplace communications." },
+  { role: "President", org: "NYU SPS Emerging Technology Student Association", dates: "January – May 2026" },
+  { role: "Campus Ambassador", org: "Perplexity", dates: "August 2025 – May 2026" },
+  { role: "Administrative Vice President", org: "NYU SPS Graduate Student Council", dates: "October 2024 – May 2025" },
+  { role: "Member", org: "NYU Public Relations League", dates: "August 2024 – May 2026" },
 ];
