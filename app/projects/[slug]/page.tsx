@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMeta } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import Markdown from "@/components/Markdown";
 import { getProject, getProjects, getSection } from "@/lib/projects";
@@ -16,12 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = getProject(slug);
   if (!project) return {};
-  return {
-    title: project.title,
-    description: project.outcome,
-    alternates: { canonical: `/projects/${slug}` },
-    openGraph: { title: project.title, description: project.outcome, url: `/projects/${slug}` },
-  };
+  return pageMeta(project.title, project.outcome, `/projects/${slug}/`);
 }
 
 // Problem -> Process -> Outcome, then tools and next steps. Missing sections are hidden.

@@ -17,9 +17,9 @@ export default function About() {
         </div>
         <div className="about-copy reveal">
           <p className="eyebrow">About me</p>
-          <h2 id="about-title" className="section-title">
+          <h1 id="about-title" className="section-title">
             I sit between the business and the build.
-          </h2>
+          </h1>
           {about.map((p) => (
             <p key={p.slice(0, 24)}>{p}</p>
           ))}
