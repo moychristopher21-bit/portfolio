@@ -6,9 +6,9 @@ export default function WhatIBring() {
       <div className="container bring">
         <div className="reveal">
           <p className="eyebrow">What I bring</p>
-          <h2 id="bring-title" className="section-title">
+          <h1 id="bring-title" className="section-title">
             The skills teams lean on me for.
-          </h2>
+          </h1>
           <ul className="chips" aria-label="Core skills">
             {skills.map((s) => (
               <li key={s} className="chip">

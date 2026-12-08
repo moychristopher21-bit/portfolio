@@ -7,9 +7,12 @@ import { site } from "@/lib/site";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
   { href: "/experience", label: "Experience" },
+  { href: "/skills", label: "Skills" },
+  { href: "/education", label: "Education" },
   { href: "/projects", label: "Projects" },
-  { href: "#contact", label: "Contact" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export default function Header() {

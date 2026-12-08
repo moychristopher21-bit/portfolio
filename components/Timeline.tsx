@@ -32,9 +32,9 @@ export default function Timeline() {
     <section className="section section-tint" aria-labelledby="timeline-title">
       <div className="container">
         <p className="eyebrow">Career</p>
-        <h2 id="timeline-title" className="section-title">
+        <h1 id="timeline-title" className="section-title">
           From consulting floor to product work.
-        </h2>
+        </h1>
         <div className="timeline" role="tablist" aria-label="Career timeline">
           {timeline.map((t, i) => (
             <button

@@ -1,15 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/meta";
 import ProjectCard from "@/components/ProjectCard";
 import ProjectGrid from "@/components/ProjectGrid";
 import { getProjects } from "@/lib/projects";
 
-export const metadata: Metadata = {
-  title: "Projects",
-  description:
-    "Case studies from Christopher Moy across go-to-market, product strategy, consulting, data and AI.",
-  alternates: { canonical: "/projects" },
-  openGraph: { url: "/projects" },
-};
+export const metadata: Metadata = pageMeta("Projects", "Case studies from Christopher Moy across go-to-market, product strategy, consulting, data and AI.", "/projects/");
 
 export default function ProjectsPage() {
   const projects = getProjects();

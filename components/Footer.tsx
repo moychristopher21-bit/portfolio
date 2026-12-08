@@ -2,17 +2,11 @@ import { site } from "@/lib/site";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="site-footer">
+    <footer className="site-footer">
       <div className="container footer-inner">
-        <div>
-          <h2 className="footer-title">Let&rsquo;s talk.</h2>
-          <p className="footer-lede">
-            The best way to reach me is email.
-          </p>
-          <a className="footer-email" href={`mailto:${site.email}`}>
-            {site.email}
-          </a>
-        </div>
+        <a className="footer-email" href={`mailto:${site.email}`}>
+          {site.email}
+        </a>
         <ul className="footer-links" aria-label="Elsewhere">
           <li>
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
