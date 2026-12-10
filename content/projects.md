@@ -40,6 +40,7 @@ tags: [Product, AI, Consulting]
 featured: true
 thumbnail: none  # use a screenshot of the Figma prototype once the link is added; until then a generated typographic card
 outcome: Led discovery and delivered client-approved specs, wireframes, and a Figma prototype for an AI-assisted Partner Health Console.
+samples: Capstone final report | partner-health-console-final-report.pdf | 21 pages ; Final presentation deck | partner-health-console-presentation.pdf | 21 slides
 ```
 
 ### Outcome
