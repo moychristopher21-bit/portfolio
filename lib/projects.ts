@@ -7,6 +7,9 @@ export { TAGS, type Tag };
 
 export type Section = { heading: string; body: string };
 
+/** A downloadable work sample stored in public/work-samples/. */
+export type Sample = { title: string; file: string; detail: string };
+
 export type Project = {
   slug: string;
   title: string;
@@ -18,6 +21,7 @@ export type Project = {
   thumbnail: string | null;
   outcome: string;
   figmaUrl: string | null;
+  samples: Sample[];
   sections: Section[];
 };
 
@@ -33,6 +37,16 @@ function parseMeta(yaml: string): Record<string, string> {
     if (m) meta[m[1]] = clean(m[2]);
   }
   return meta;
+}
+
+/** "Title | file.pdf | detail ; Title | file.pdf | detail" -> Sample[] */
+function parseSamples(value: string | undefined): Sample[] {
+  if (!value) return [];
+  return value
+    .split(";")
+    .map((entry) => entry.split("|").map((p) => p.trim()))
+    .filter(([title, file]) => title && file && /^[a-z0-9-]+\.pdf$/.test(file))
+    .map(([title, file, detail]) => ({ title, file, detail: detail ?? "" }));
 }
 
 function parseProject(block: string): Project | null {
@@ -72,6 +86,7 @@ function parseProject(block: string): Project | null {
     thumbnail: thumb && thumb !== "none" ? thumb : null,
     outcome: meta.outcome,
     figmaUrl: figma && /^https:\/\/(www\.)?figma\.com\//.test(figma) ? figma : null,
+    samples: parseSamples(meta.samples),
     sections,
   };
 }

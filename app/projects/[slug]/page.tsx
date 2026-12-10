@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/meta";
+import { basePath } from "@/lib/url";
 import { notFound } from "next/navigation";
 import Markdown from "@/components/Markdown";
 import { getProject, getProjects, getSection } from "@/lib/projects";
@@ -91,6 +92,30 @@ export default async function CaseStudy({ params }: Props) {
               </section>
             );
           })}
+
+          {project.samples.length > 0 && (
+            <section className="case-section">
+              <h2>Work samples</h2>
+              <ul className="samples">
+                {project.samples.map((s) => (
+                  <li key={s.file}>
+                    <a
+                      className="sample"
+                      href={`${basePath}/work-samples/${s.file}`}
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <span className="sample-title">{s.title}</span>
+                      <span className="sample-meta">
+                        PDF{s.detail ? ` · ${s.detail}` : ""}
+                        <span className="sr-only"> (opens in a new tab)</span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <nav className="case-nav" aria-label="More projects">
             <Link className="text-link" href="/projects">

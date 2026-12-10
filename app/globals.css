@@ -1034,6 +1034,52 @@ main:focus {
   border: 0;
 }
 
+.samples {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s2);
+}
+
+@media (min-width: 640px) {
+  .samples {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.sample {
+  display: grid;
+  gap: 0.25rem;
+  height: 100%;
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--tint);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
+}
+
+.sample:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.sample-title {
+  font-weight: 600;
+}
+
+.sample-title::after {
+  content: " \2197";
+  color: var(--accent);
+}
+
+.sample-meta {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 .case-nav {
   display: flex;
   flex-wrap: wrap;
