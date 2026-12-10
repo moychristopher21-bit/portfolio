@@ -114,6 +114,14 @@ export default async function CaseStudy({ params }: Props) {
                   </li>
                 ))}
               </ul>
+              {project.slug === "gotham-oracle-partner-health-console" && (
+                <p className="samples-more">
+                  <Link className="text-link" href="/capstone">
+                    See all 10 project documents, from proposal to final deck
+                    <span aria-hidden="true"> &rarr;</span>
+                  </Link>
+                </p>
+              )}
             </section>
           )}
 
