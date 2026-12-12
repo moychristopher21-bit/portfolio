@@ -22,6 +22,7 @@ export type Project = {
   outcome: string;
   figmaUrl: string | null;
   samples: Sample[];
+  notebook: string | null;
   sections: Section[];
 };
 
@@ -87,6 +88,7 @@ function parseProject(block: string): Project | null {
     outcome: meta.outcome,
     figmaUrl: figma && /^https:\/\/(www\.)?figma\.com\//.test(figma) ? figma : null,
     samples: parseSamples(meta.samples),
+    notebook: meta.notebook && /^[a-z0-9-]+$/.test(meta.notebook) ? meta.notebook : null,
     sections,
   };
 }

@@ -1145,6 +1145,73 @@ main:focus {
   }
 }
 
+.notebook {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--s3);
+  min-width: 0;
+}
+
+.nb-cell {
+  display: grid;
+  gap: var(--s1);
+  min-width: 0;
+}
+
+.nb-label {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.nb-code,
+.nb-output {
+  margin: 0;
+  padding: var(--s2);
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  white-space: pre;
+}
+
+.nb-code {
+  background: var(--ink);
+  color: #e5e7eb;
+}
+
+.nb-output {
+  background: var(--tint);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+}
+
+.nb-image {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.case-section-wide {
+  max-width: none;
+}
+
+@media (min-width: 768px) {
+  .case-section-wide {
+    grid-template-columns: 1fr;
+    gap: var(--s2);
+  }
+}
+
+.case-section > * {
+  min-width: 0;
+}
+
 .case-nav {
   display: flex;
   flex-wrap: wrap;

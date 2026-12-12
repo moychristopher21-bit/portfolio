@@ -295,3 +295,42 @@ NVIDIA faces three risks over the next three years: a slowdown in hyperscaler AI
 
 ### Result
 Three targeted mitigation packages with cost-benefit estimates, a near-, medium- and long-term implementation timeline, and board recommendations, presented as a deck with an accompanying memo.
+
+---
+
+## Portfolio risk management (class project)
+
+```yaml
+slug: portfolio-risk-management
+title: Portfolio risk management in Python
+org: NYU coursework · Advanced Risk Analytics
+role: Individual assignment
+dates: November 2025
+tags: [Data]
+featured: false
+thumbnail: none  # generated typographic card
+outcome: Measured a five-asset portfolio's return, volatility, Sharpe ratio, value at risk and stress-test loss in Python, and explained what the numbers mean in a memo.
+notebook: portfolio-risk
+samples: Accompanying memo | portfolio-risk-management-memo.pdf | 5 pages · Nov 17, 2025 ; Python notebook | portfolio-risk-management.ipynb | download
+```
+
+### Outcome
+A Python risk analysis of a five-asset portfolio and a memo interpreting the results, for Advanced Risk Analytics. The portfolio returned 7.11% a year with 1.47% volatility and a Sharpe ratio of 2.14.
+
+### My role
+Individual assignment. I wrote the Python analysis and the memo.
+
+### Problem
+How risky is the portfolio, and is its return worth that risk? The analysis needed to measure return, volatility, risk-adjusted return, likely worst-case losses and behavior under stress, using monthly asset returns and portfolio weights.
+
+### Process
+- **Returns:** multiplied each month's asset returns by their portfolio weights to get the monthly portfolio return.
+- **Risk:** annualized volatility from the asset covariance matrix, and the Sharpe ratio against the risk-free rate.
+- **Losses:** 95% value at risk, monthly and annualized, and a stress test with every asset two standard deviations worse than usual.
+- **Charts:** return over time, 6-month rolling volatility, Sharpe ratio by year, a return histogram with the VaR line, normal versus stress returns, and an asset correlation heatmap.
+
+### Result
+The 95% VaR was a 0.11% loss in a month (0.37% annualized), and the two-standard-deviation stress test lost about 1.01%. The memo concludes the portfolio is very safe and well diversified, possibly too safe, since accepting more risk could earn more.
+
+### Tools
+Python (pandas, NumPy, SciPy, Matplotlib, seaborn), Google Colab
