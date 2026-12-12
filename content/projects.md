@@ -259,3 +259,39 @@ Customers rely on generic fashion recommendations that ignore their own wardrobe
 
 ### Result
 The status report re-planned the project around the tariffs, estimating an additional $825,000 in cost and a potential 2-month extension, and set up a Tariff Response Task Force to adjust the recommendation algorithm and the timeline.
+
+---
+
+## NVIDIA risk analysis (class project)
+
+```yaml
+slug: nvidia-risk-analysis
+title: NVIDIA emerging risk analysis
+org: NYU coursework · Advanced Risk Analytics
+role: Team member (team of three), final project
+dates: December 2025
+tags: [Data, AI, Consulting]
+featured: false
+thumbnail: none  # generated typographic card
+outcome: Quantified three emerging risks to NVIDIA with regression, Monte Carlo simulation and stress tests, and turned them into board-level mitigation plans, KPIs and a risk appetite statement.
+samples: Board presentation | nvidia-risk-analysis-deck.pdf | 22 slides · Dec 10, 2025 ; Accompanying memo | nvidia-risk-analysis-memo.pdf | 5 pages · Dec 9, 2025
+```
+
+### Outcome
+A board-style risk analysis of NVIDIA for the Advanced Risk Analytics final project: three quantified risks, a consolidated threat matrix, mitigation packages with cost-benefit, and recommendations for the board. This was coursework based on public data, not work for NVIDIA. Teammates' names are replaced with Teammate 1 and Teammate 2 in the documents.
+
+### My role
+One of three team members on the final project for Advanced Risk Analytics.
+
+### Problem
+NVIDIA faces three risks over the next three years: a slowdown in hyperscaler AI capex, margin compression from intensifying competition, and a Taiwan / TSMC geopolitical and supply-chain shock. The question was how much each could hurt revenue, EPS, free cash flow and ROIC, on its own and together.
+
+### Process
+- **Data:** NVIDIA's financial filings and Kaggle datasets on revenue, margins, geographic mix and hyperscaler capex.
+- **Capex slowdown:** an OLS regression linking hyperscaler capex to NVIDIA data-center revenue, with Bull, Base and Bear scenarios and a 10,000-path Monte Carlo simulation.
+- **Margin compression:** scenarios built on historical net margin levels and volatility.
+- **Geopolitical shock:** stress tests on revenue concentration in Taiwan, China and Singapore and on dependence on TSMC.
+- **Synthesis:** a threat matrix and heat map scoring likelihood and impact, KPIs to monitor each risk, and a formal risk appetite statement.
+
+### Result
+Three targeted mitigation packages with cost-benefit estimates, a near-, medium- and long-term implementation timeline, and board recommendations, presented as a deck with an accompanying memo.
