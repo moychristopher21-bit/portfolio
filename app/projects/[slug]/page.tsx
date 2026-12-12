@@ -4,6 +4,8 @@ import { pageMeta } from "@/lib/meta";
 import { basePath } from "@/lib/url";
 import { notFound } from "next/navigation";
 import Markdown from "@/components/Markdown";
+import Notebook from "@/components/Notebook";
+import { getNotebook } from "@/lib/notebook";
 import { getProject, getProjects, getSection } from "@/lib/projects";
 
 export const dynamicParams = false;
@@ -93,6 +95,13 @@ export default async function CaseStudy({ params }: Props) {
             );
           })}
 
+          {project.notebook && (
+            <section className="case-section case-section-wide">
+              <h2>Python notebook</h2>
+              <Notebook name={project.notebook} cells={getNotebook(project.notebook)} />
+            </section>
+          )}
+
           {project.samples.length > 0 && (
             <section className="case-section">
               <h2>Work samples</h2>
@@ -107,7 +116,8 @@ export default async function CaseStudy({ params }: Props) {
                     >
                       <span className="sample-title">{s.title}</span>
                       <span className="sample-meta">
-                        PDF{s.detail ? ` · ${s.detail}` : ""}
+                        {s.file.endsWith(".ipynb") ? "Jupyter notebook" : "PDF"}
+                        {s.detail ? ` · ${s.detail}` : ""}
                         <span className="sr-only"> (opens in a new tab)</span>
                       </span>
                     </a>
