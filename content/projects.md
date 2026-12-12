@@ -225,3 +225,37 @@ How AI can be used for content moderation in workplace communications.
 ### Result
 In progress.
 
+
+---
+
+## AItelier CLAIRE (class project)
+
+```yaml
+slug: aitelier-claire
+title: AItelier CLAIRE AI stylist program
+org: NYU coursework · Managing Technical Projects
+role: Project Manager (class project)
+dates: February – April 2025
+tags: [Product, AI]
+featured: false
+thumbnail: none  # generated typographic card
+outcome: Planned a 22-month, $5 million AI jewelry and watch stylist program for a hypothetical luxury client, from charter to functional spec to a status report that re-planned around new tariffs.
+samples: Project charter | aitelier-claire-project-charter.pdf | 6 pages · Feb 12, 2025 ; Functional specifications | aitelier-claire-functional-spec.pdf | 8 pages · Mar 18, 2025 ; Monthly status report | aitelier-claire-status-report.pdf | 12 pages · Apr 30, 2025
+```
+
+### Outcome
+A full project management package for AItelier CLAIRE, an AI stylist that analyzes a customer's wardrobe and recommends jewelry and watches. This was coursework with a hypothetical client (Richemont), not real client work, and is not affiliated with Richemont.
+
+### My role
+Project Manager for the class project. I wrote the project charter, the functional specifications and a monthly status report.
+
+### Problem
+Customers rely on generic fashion recommendations that ignore their own wardrobe and style, and the luxury jewelry and watch market remains largely under-digitized. Many customers prefer to buy these items in store, so online shoppers struggle to picture how a piece will look with what they already own.
+
+### Process
+- **Project charter:** defined the problem, objective, scope, assumptions and constraints (a fixed $5 million budget and a 22-month timeline), threats and opportunities, and a milestone plan from collection digitization through model training, prototype, beta testing and a December 2026 launch.
+- **Functional specifications:** turned the charter into numbered business, user, functional, data, security, regulatory and quality requirements for each stakeholder group.
+- **Monthly status report:** reported schedule, budget, scope and quality status, and worked through the impact of the April 2025 tariffs on Swiss watch imports.
+
+### Result
+The status report re-planned the project around the tariffs, estimating an additional $825,000 in cost and a potential 2-month extension, and set up a Tariff Response Task Force to adjust the recommendation algorithm and the timeline.
