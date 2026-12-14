@@ -1417,6 +1417,26 @@ main:focus {
   color: var(--muted);
 }
 
+.badge-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+  margin: var(--s2) 0 var(--s5);
+}
+
+.credly-badge {
+  min-width: 150px;
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.credly-badge iframe {
+  border: 0;
+}
+
 .contact-email {
   display: inline-block;
   font-family: var(--font-display);

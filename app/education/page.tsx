@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/meta";
-import { education, leadership } from "@/lib/site";
+import { badges, education, leadership } from "@/lib/site";
+import CredlyBadge from "@/components/CredlyBadge";
 
-export const metadata: Metadata = pageMeta("Education", "Christopher Moy's education (NYU MS Management and Analytics, Notre Dame BBA Business Analytics), research and leadership.", "/education/");
+export const metadata: Metadata = pageMeta("Education", "Christopher Moy's education (NYU MS Management and Analytics, Notre Dame BBA Business Analytics), research, leadership and certifications.", "/education/");
 
 export default function EducationPage() {
   return (
@@ -40,6 +41,18 @@ export default function EducationPage() {
             </li>
           ))}
         </ul>
+        {badges.length > 0 && (
+          <>
+            <h2 className="subhead">Certifications and badges</h2>
+            <ul className="badge-list">
+              {badges.map((b) => (
+                <li key={b.credlyId} className="badge-item">
+                  <CredlyBadge badgeId={b.credlyId} label={b.label} />
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
     </section>
   );

@@ -7,6 +7,7 @@ Pages: Home, About, Experience, Skills, Education, Projects (with a case study p
 ## Edit the content
 - `content/projects.md`: projects and case studies. The site reads this file at build time, so editing it updates the Projects page, the featured cards and the case study pages. Leave out any heading you have nothing true to say under; the site hides it.
 - `lib/site.ts`: copy for every page except Projects (headline, stats, About, timeline, skills, education, leadership), all taken from `content/cv.md`.
+- `lib/site.ts` → `badges`: Credly badges on the Education page. Paste the `data-share-badge-id` from Credly's embed code to add another.
 - `public/Christopher-Moy-CV.pdf`: the CV behind every "Download CV" button.
 - `public/images/chris-moy.jpg`: headshot.
 - `app/globals.css`: design tokens (colors, fonts, spacing) at the top.

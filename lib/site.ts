@@ -94,6 +94,12 @@ export const credentials = [
   { name: "University of Notre Dame", detail: "BBA Business Analytics, Mendoza College of Business" },
 ];
 
+// Credly badges shown on the Education page. Add one entry per badge: the id is the
+// data-share-badge-id from Credly's "Share > Embed" code.
+export const badges = [
+  { credlyId: "c9c144ba-edfa-43e0-ad7b-6c0c7afc4337", label: "View my Credly badge" },
+];
+
 export const education = [
   {
     school: "New York University, School of Professional Studies",
