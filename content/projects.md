@@ -334,3 +334,42 @@ The 95% VaR was a 0.11% loss in a month (0.37% annualized), and the two-standard
 
 ### Tools
 Python (pandas, NumPy, SciPy, Matplotlib, seaborn), Google Colab
+
+---
+
+## GrocerGo data warehouse (class project)
+
+```yaml
+slug: grocergo-data-warehouse
+title: GrocerGo data warehouse and analytics pipeline
+org: NYU coursework · Advanced Data Warehousing & Applications
+role: Team member, group project
+dates: December 2025
+tags: [Data]
+featured: false
+thumbnail: none  # generated typographic card
+outcome: Built a dbt star schema, five KPI models and 80+ data tests for a fictional grocery delivery service, and used the dashboards to show its delivery problems are systemic.
+samples: Final presentation deck | grocergo-data-warehouse-deck.pdf | 14 slides · Dec 10, 2025
+```
+
+### Outcome
+A data warehouse and analytics pipeline for GrocerGo, a fictional local grocery delivery service, built as a group project for Advanced Data Warehousing & Applications. It turns raw order data into a tested star schema, five KPIs, dashboards and business recommendations.
+
+### My role
+Team member on the group project.
+
+### Problem
+GrocerGo connects customers with nearby supermarkets in a single city, using gig couriers and a 60–90 minute delivery window. The business needed reliable answers to three questions: how well it delivers, how loyal its customers are, and what they typically buy.
+
+### Process
+- **Staging:** raw CSV imports flow into six dbt staging models that standardize types, fix obvious data errors and normalize categories. Out-of-order timestamps are set to NULL and negative financial values are corrected to 0.
+- **Intermediate layer:** one model pivots row-per-event status records (placed, accepted, picked up, delivered, cancelled) into a single order row and validates timestamp order; another computes basket size per order.
+- **Star schema:** a fact table, fct_orders, at one row per order, with customer, merchant, courier and date dimensions using MD5 surrogate keys and Type 1 slowly changing dimensions.
+- **KPIs:** on-time delivery rate, average delivery minutes, late delivery share, repeat customer rate and average basket size, each built as its own model from the fact table.
+- **Testing:** 80+ generic tests (unique, not null, relationships and accepted values) and 7 custom tests. These fixed 308 negative-tip orders, caught 204 out-of-order records, and flagged 353 orders outside the expected $5–$1,000 range.
+
+### Result
+The dashboards showed on-time delivery around 33–35%, late share around 43–45% and delivery at about 65 minutes across every merchant category, courier vehicle type, hour and weekday, so the delays are a systemic operational problem rather than demand- or merchant-driven. Basket size held at about 3 items and the monthly repeat customer rate at 31.5%. The team recommended overhauling delivery efficiency and promised times, improving the first-order experience with a loyalty program and order subscriptions, and using promotions to raise basket size from 3 to 4–5 items.
+
+### Tools
+dbt, SQL
