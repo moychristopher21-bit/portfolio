@@ -17,6 +17,7 @@ dates: Month YYYY – Month YYYY
 tags: [GTM, Product, Consulting, Data, AI]   # only these five, used by the filter
 featured: true                # true for the 3 home-page cards
 thumbnail: /images/projects/url-slug.jpg     # or none for a generated typographic card
+logo: org-name.png            # optional, file in public/images/logos/, shown on the card
 outcome: One line, bold on the card and at the top of the case study
 figma_url: optional, embeds a Figma prototype iframe when present
 ```
@@ -39,6 +40,7 @@ dates: January – May 2026
 tags: [Product, AI, Consulting]
 featured: true
 thumbnail: none  # use a screenshot of the Figma prototype once the link is added; until then a generated typographic card
+logo: gotham-oracle.png
 outcome: Led discovery and delivered client-approved specs, wireframes, and a Figma prototype for an AI-assisted Partner Health Console.
 samples: Capstone final report | partner-health-console-final-report.pdf | 21 pages ; Final presentation deck | partner-health-console-presentation.pdf | 21 slides
 ```
@@ -77,6 +79,7 @@ dates: August – December 2025
 tags: [GTM, Product]
 featured: true
 thumbnail: none  # generated typographic card
+logo: socially.png
 outcome: Won first place in a course pitch competition hosted by Base44.
 ```
 
@@ -108,6 +111,7 @@ dates: October – December 2025
 tags: [Product, GTM, Consulting]
 featured: true
 thumbnail: none  # generated typographic card
+logo: loeb-nyc.png
 outcome: Evaluated 20+ product concepts and recommended a launch approach for a private air charter concept.
 ```
 
@@ -139,6 +143,7 @@ dates: October 2020 – June 2023
 tags: [Consulting, Data]
 featured: false
 thumbnail: none  # generated typographic card, no client logos
+logo: ey.png
 outcome: Coordinated global teams to resolve 1,000+ defects across two SAP Finance transformations while holding milestones.
 ```
 
@@ -176,6 +181,7 @@ dates: June – September 2019
 tags: [Data, Product]
 featured: false
 thumbnail: none  # generated typographic card
+logo: chicago-learning-exchange.png
 outcome: Rolled out Salesforce with full staff adoption, cutting an estimated 10 hours a week of manual tracking.
 ```
 
@@ -210,6 +216,7 @@ dates: January 2026 – Present
 tags: [AI, Data]
 featured: false
 thumbnail: none  # generated typographic card
+logo: nyu.png
 outcome: Ongoing research into how AI can support content moderation in workplace communications.
 ```
 
@@ -239,6 +246,7 @@ dates: February – April 2025
 tags: [Product, AI]
 featured: false
 thumbnail: none  # generated typographic card
+logo: nyu.png
 outcome: Planned a 22-month, $5 million AI jewelry and watch stylist program for a hypothetical luxury client, from charter to functional spec to a status report that re-planned around new tariffs.
 samples: Project charter | aitelier-claire-project-charter.pdf | 6 pages · Feb 12, 2025 ; Functional specifications | aitelier-claire-functional-spec.pdf | 8 pages · Mar 18, 2025 ; Monthly status report | aitelier-claire-status-report.pdf | 12 pages · Apr 30, 2025
 ```
@@ -273,6 +281,7 @@ dates: December 2025
 tags: [Data, AI, Consulting]
 featured: false
 thumbnail: none  # generated typographic card
+logo: nyu.png
 outcome: Quantified three emerging risks to NVIDIA with regression, Monte Carlo simulation and stress tests, and turned them into board-level mitigation plans, KPIs and a risk appetite statement.
 samples: Board presentation | nvidia-risk-analysis-deck.pdf | 22 slides · Dec 10, 2025 ; Accompanying memo | nvidia-risk-analysis-memo.pdf | 5 pages · Dec 9, 2025
 ```
@@ -309,6 +318,7 @@ dates: November 2025
 tags: [Data]
 featured: false
 thumbnail: none  # generated typographic card
+logo: nyu.png
 outcome: Measured a five-asset portfolio's return, volatility, Sharpe ratio, value at risk and stress-test loss in Python, and explained what the numbers mean in a memo.
 notebook: portfolio-risk
 samples: Accompanying memo | portfolio-risk-management-memo.pdf | 5 pages · Nov 17, 2025 ; Python notebook | portfolio-risk-management.ipynb | download
@@ -348,6 +358,7 @@ dates: December 2025
 tags: [Data]
 featured: false
 thumbnail: none  # generated typographic card
+logo: nyu.png
 outcome: Built a dbt star schema, five KPI models and 80+ data tests for a fictional grocery delivery service, and used the dashboards to show its delivery problems are systemic.
 samples: Final presentation deck | grocergo-data-warehouse-deck.pdf | 14 slides · Dec 10, 2025
 ```

@@ -19,6 +19,8 @@ export type Project = {
   tags: Tag[];
   featured: boolean;
   thumbnail: string | null;
+  /** Organization logo in public/images/logos/, shown on the card. */
+  logo: string | null;
   outcome: string;
   figmaUrl: string | null;
   samples: Sample[];
@@ -85,6 +87,7 @@ function parseProject(block: string): Project | null {
     tags,
     featured: meta.featured === "true",
     thumbnail: thumb && thumb !== "none" ? thumb : null,
+    logo: meta.logo && /^[a-z0-9-]+\.(png|svg|jpg)$/.test(meta.logo) ? meta.logo : null,
     outcome: meta.outcome,
     figmaUrl: figma && /^https:\/\/(www\.)?figma\.com\//.test(figma) ? figma : null,
     samples: parseSamples(meta.samples),
