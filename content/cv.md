@@ -96,6 +96,10 @@ The July 2023 – July 2024 period is left unlabeled.
   Master of Science in Management and Analytics · Concentration: Risk Analytics · GPA 4.00/4.00 · NYU SPS Academic Excellence Award
 - **University of Notre Dame, Mendoza College of Business** · August 2016 – May 2020
   Bachelor of Business Administration, Business Analytics · Minor: Peace Studies
+- **The University of Hong Kong** · August – December 2018
+  Exchange student
+- **University of Notre Dame International Economics Program, Berlin, Germany** · Summer 2017
+  Summer Study Abroad Program
 
 **Credentials strip:** EY · NYU SPS MS Management & Analytics · Notre Dame BBA Business Analytics
 

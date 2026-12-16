@@ -94,7 +94,7 @@ export const credentials = [
   { name: "University of Notre Dame", detail: "BBA Business Analytics, Mendoza College of Business" },
 ];
 
-// Credly badges shown on the Education page. Add one entry per badge: the id is the
+// Credly badges shown on the Skills page. Add one entry per badge: the id is the
 // data-share-badge-id from Credly's "Share > Embed" code.
 export const badges = [
   { credlyId: "c9c144ba-edfa-43e0-ad7b-6c0c7afc4337", label: "View my Credly badge" },
@@ -112,6 +112,18 @@ export const education = [
     dates: "August 2016 – May 2020",
     degree: "Bachelor of Business Administration, Business Analytics",
     details: ["Minor: Peace Studies"],
+  },
+  {
+    school: "The University of Hong Kong",
+    dates: "August – December 2018",
+    degree: "Exchange student",
+    details: ["Hong Kong"],
+  },
+  {
+    school: "University of Notre Dame International Economics Program",
+    dates: "Summer 2017",
+    degree: "Summer Study Abroad Program",
+    details: ["Berlin, Germany"],
   },
 ];
 
