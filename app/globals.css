@@ -1465,3 +1465,8 @@ main:focus {
   margin: var(--s2) 0 var(--s4);
   overflow-wrap: anywhere;
 }
+
+.edu-note {
+  margin-top: var(--s5);
+  color: var(--muted);
+}

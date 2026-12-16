@@ -1,4 +1,5 @@
-import { howIWork, skills } from "@/lib/site";
+import { badges, howIWork, skills } from "@/lib/site";
+import CredlyBadge from "@/components/CredlyBadge";
 
 export default function WhatIBring() {
   return (
@@ -31,6 +32,18 @@ export default function WhatIBring() {
             ))}
           </ol>
         </div>
+        {badges.length > 0 && (
+          <div className="reveal">
+            <h2 className="subhead">Certifications and badges</h2>
+            <ul className="badge-list">
+              {badges.map((b) => (
+                <li key={b.credlyId} className="badge-item">
+                  <CredlyBadge badgeId={b.credlyId} label={b.label} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
     </section>
   );
