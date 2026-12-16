@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Project } from "@/lib/projects";
+import { basePath } from "@/lib/url";
 
 export default function ProjectCard({ project, headingLevel = 3 }: { project: Project; headingLevel?: 2 | 3 }) {
   const Heading = headingLevel === 2 ? "h2" : "h3";
@@ -10,7 +11,23 @@ export default function ProjectCard({ project, headingLevel = 3 }: { project: Pr
         {project.thumbnail ? (
           <Image src={project.thumbnail} alt="" fill sizes="(min-width: 1024px) 340px, 100vw" />
         ) : (
-          <span className="card-thumb-org">{project.org.replace(/\s*\(.*\)$/, "")}</span>
+          <>
+            {project.logo && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                className="card-thumb-logo"
+                src={`${basePath}/images/logos/${project.logo}`}
+                alt=""
+                width={64}
+                height={64}
+                loading="lazy"
+              />
+            )}
+            <span className="card-thumb-org">
+              {/* With a logo showing, "NYU coursework · Course" only needs the course name. */}
+              {project.org.replace(/\s*\(.*\)$/, "").replace(project.logo ? /^.*·\s*/ : /^$/, "")}
+            </span>
+          </>
         )}
       </div>
       <div className="card-body">
