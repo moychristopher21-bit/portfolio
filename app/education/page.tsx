@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/meta";
 import Link from "next/link";
 import { education, leadership } from "@/lib/site";
+import { basePath } from "@/lib/url";
 
 export const metadata: Metadata = pageMeta("Education", "Christopher Moy's education (NYU MS Management and Analytics, Notre Dame BBA Business Analytics), study abroad, research and leadership.", "/education/");
 
@@ -16,6 +17,8 @@ export default function EducationPage() {
         <ul className="edu-list">
           {education.map((e) => (
             <li key={e.school} className="edu-item">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="edu-logo" src={`${basePath}/images/logos/${e.logo}`} alt="" width={56} height={56} loading="lazy" />
               <p className="edu-dates">{e.dates}</p>
               <h2 className="edu-school">{e.school}</h2>
               <p className="edu-degree">{e.degree}</p>

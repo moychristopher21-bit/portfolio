@@ -103,24 +103,28 @@ export const badges = [
 export const education = [
   {
     school: "New York University, School of Professional Studies",
+    logo: "nyu.png",
     dates: "August 2024 – May 2026",
     degree: "Master of Science in Management and Analytics",
     details: ["Concentration: Risk Analytics", "GPA 4.00/4.00", "NYU SPS Academic Excellence Award"],
   },
   {
     school: "University of Notre Dame, Mendoza College of Business",
+    logo: "notre-dame.png",
     dates: "August 2016 – May 2020",
     degree: "Bachelor of Business Administration, Business Analytics",
     details: ["Minor: Peace Studies"],
   },
   {
     school: "The University of Hong Kong",
+    logo: "hku.png",
     dates: "August – December 2018",
     degree: "Exchange student",
     details: ["Hong Kong"],
   },
   {
     school: "University of Notre Dame International Economics Program",
+    logo: "notre-dame.png",
     dates: "Summer 2017",
     degree: "Summer Study Abroad Program",
     details: ["Berlin, Germany"],
