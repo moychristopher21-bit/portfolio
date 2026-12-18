@@ -98,6 +98,7 @@ export const credentials = [
 // data-share-badge-id from Credly's "Share > Embed" code.
 export const badges = [
   { credlyId: "c9c144ba-edfa-43e0-ad7b-6c0c7afc4337", label: "View my Credly badge" },
+  { credlyId: "61b3efe8-ac8b-4d62-8901-0c22dd9e7323", label: "View my McKinsey Forward badge" },
 ];
 
 export const education = [
