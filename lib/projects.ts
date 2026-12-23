@@ -8,7 +8,7 @@ export { TAGS, type Tag };
 export type Section = { heading: string; body: string };
 
 /** A downloadable work sample stored in public/work-samples/. */
-export type Sample = { title: string; file: string; detail: string };
+export type Sample = { title: string; file: string; detail: string; download: string | null };
 
 export type Project = {
   slug: string;
@@ -42,14 +42,14 @@ function parseMeta(yaml: string): Record<string, string> {
   return meta;
 }
 
-/** "Title | file.pdf | detail ; Title | file.pdf | detail" -> Sample[] */
+/** "Title | file.pdf | detail | optional download name ; ..." -> Sample[] */
 function parseSamples(value: string | undefined): Sample[] {
   if (!value) return [];
   return value
     .split(";")
     .map((entry) => entry.split("|").map((p) => p.trim()))
     .filter(([title, file]) => title && file && /^[a-z0-9-]+\.pdf$/.test(file))
-    .map(([title, file, detail]) => ({ title, file, detail: detail ?? "" }));
+    .map(([title, file, detail, download]) => ({ title, file, detail: detail ?? "", download: download || null }));
 }
 
 function parseProject(block: string): Project | null {

@@ -113,6 +113,7 @@ export default async function CaseStudy({ params }: Props) {
                       href={`${basePath}/work-samples/${s.file}`}
                       target="_blank"
                       rel="noopener"
+                      download={s.download ?? undefined}
                     >
                       <span className="sample-title">{s.title}</span>
                       <span className="sample-meta">
