@@ -384,3 +384,40 @@ The dashboards showed on-time delivery around 33–35%, late share around 43–4
 
 ### Tools
 dbt, SQL
+
+---
+
+## Machine learning in warehouse operations (class project)
+
+```yaml
+slug: ml-in-warehouse-operations
+title: The application of machine learning in warehouse operations
+org: University of Hong Kong · IIMT3681 – Supply Chain Management
+role: Team member (group of five), exchange semester
+dates: Fall 2018
+tags: [AI, Data]
+featured: false
+thumbnail: none  # generated typographic card
+logo: hku.png
+outcome: Co-wrote a research report on how machine learning improves demand forecasting, inventory management and route optimization in warehouses, with case studies of Zalando and INFERA.
+samples: Group report | ml-in-warehouse-operations.pdf | 37 pages · Dec 11, 2018 | ML in Warehouse Operations.pdf
+```
+
+### Outcome
+A research report for IIMT3681 – Supply Chain Management at the University of Hong Kong, written during my exchange semester. It explains how machine learning changes the flow of goods into and out of the warehouse, and closes with two company case studies. Teammates' names are replaced with Teammate 1–4 in the document.
+
+### My role
+One of five members of the project group (Group 5).
+
+### Problem
+Machine learning was starting to reshape supply chain management, but how it applied to day-to-day warehouse operations was less clear. The report set out to explain what it does in three areas tied to the warehouse: demand forecasting, inventory management, and route optimization.
+
+### Process
+- **Foundations:** traced artificial intelligence and machine learning from their origins to their role in the traditional supply chain.
+- **Demand forecasting:** followed the shift from naïve forecasts and demand modelling to machine learning, and its benefits for accuracy, data integration and reacting quickly to demand changes.
+- **Inventory management:** looked at robotics and the Internet of Things, and how they reduce forecasting errors, track stock, cut idle stock and manpower, and centralize data.
+- **Route optimization:** how machine learning finds delivery and in-warehouse routes from factors such as traffic, service time between stops, weather and time of year.
+- **Case studies:** Zalando, which used a neural network on GPUs to speed up warehouse picking routes, and INFERA, which used machine learning to predict delivery times.
+
+### Result
+The report concludes that machine learning has moved from a side topic to a key source of competitive advantage, and that it already offers large optimization potential across nearly every part of warehouse operations, even though mainstream adoption is still several years away.
